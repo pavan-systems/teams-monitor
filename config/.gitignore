@@ -1,0 +1,5 @@
+# Ignore actual config (contains client_id, tenant_ids)
+config.json
+
+# Keep the example
+!config.example.json

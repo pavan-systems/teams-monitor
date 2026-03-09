@@ -1,0 +1,45 @@
+{
+  "client_id": "YOUR-AZURE-AD-APP-CLIENT-ID",
+  "authority": "https://login.microsoftonline.com/common",
+  "scopes": [
+    "Mail.Read",
+    "Mail.ReadBasic",
+    "Chat.Read",
+    "ChannelMessage.Read.All",
+    "Calendars.Read",
+    "Tasks.Read",
+    "User.Read",
+    "Presence.Read",
+    "offline_access"
+  ],
+  "accounts": [
+    {
+      "name": "primary",
+      "email": "you@yourdomain.com",
+      "tenant_id": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    },
+    {
+      "name": "secondary",
+      "email": "you@otherdomain.com",
+      "tenant_id": "yyyyyyyy-yyyy-yyyy-yyyy-yyyyyyyyyyyy"
+    }
+  ],
+  "schedule": {
+    "runs_per_day": 4,
+    "times_cet": ["07:00", "10:30", "14:00", "17:30"]
+  },
+  "output": {
+    "canvas_enabled": true,
+    "whatsapp_enabled": true,
+    "whatsapp_target": "+32XXXXXXXXX"
+  },
+  "alerts": {
+    "critical_immediate": true,
+    "high_during_hours": true,
+    "working_hours": {"start": "08:00", "end": "18:00"},
+    "deadline_warnings": ["2h", "1h", "30m"],
+    "morning_summary": "07:00",
+    "quiet_hours": {"start": "22:00", "end": "07:00"},
+    "quiet_hours_override_critical": true
+  }
+}
